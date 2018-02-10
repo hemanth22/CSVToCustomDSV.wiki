@@ -1,4 +1,4 @@
-# Pre-requisting 
+# Prerequisite
 
 1. Solaris installed in virtual machine
 2. bash and text-utilities package
@@ -13,7 +13,7 @@ Download this repository in local machine using below command
 
 `$git --branch=solaris clone https://github.com/hemanth22/CSVToCustomDSV.git`
 
-Execute the script name :- solaris_csv2dsv.sh
+Execute the script name :- solaris_csv2dsv.sh and you will get the result
 
 `$./solaris_csv2dsv.sh`
 
